@@ -1,2 +1,1 @@
-vless://09dd0c6e-2b84-3210-0efb-95942beee6bd@140.235.169.3:8443?fp=chrome&pbk=fCVnWVMTCS5fzMMTwk7EaBLlg4a2kAVDt2CG2jwobQ0&security=reality&serviceName=TunService&sni=download.nvidia.com&type=grpc#US 🇺🇸 | @Raydikalx | FD19E9
-vless://09dd0c6e-2b84-3210-0efb-95942beee6bd@88.218.44.3:8443?fp=chrome&pbk=Nnpwm8dqFl9dlMJmg0M9G11vmgCKzNagFTn4tH4sWy4&security=reality&serviceName=TunService&sni=dl.kaspersky.com&type=grpc#US 🇺🇸 | @Raydikalx | 22AC83
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@170.114.45.239:2095?path=%2F&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
