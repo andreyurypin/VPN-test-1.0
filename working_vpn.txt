@@ -1,1 +1,1 @@
-vless://674a9b19-5c04-4041-a453-135d41eb8aae@support.zoom.us:80?type=ws&path=%2F%40Mr_crazy_Heart_Hacker&host=lk-free.crazyhearthacker.store&sni=support.zoom.us#%F0%9F%87%B1%F0%9F%87%B0%20Sri%20Lanka%2C%20Battaramulla%20%7C%20%5BBL%5D
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#RU 🇷🇺 | @Raydikalx | B3D47C
