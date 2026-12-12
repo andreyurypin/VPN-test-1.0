@@ -1,2 +1,2 @@
 vless://ed809ef1-338d-4355-b9e8-2de0e522202f@170.114.45.239:2095?security=none&sni=render.com&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@95.174.92.103:443?flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&security=reality&sid=ce4cd8d433634055&sni=user-ru24.nfnpx.online&type=tcp#RU 🇷🇺 | @Raydikalx | DC09A3
+vless://2fad99a0-c3bf-4c27-834c-784991bd0ff2@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=blog.worldoftanks.eu#US 🇺🇸 | @Raydikalx | A1B7AD
