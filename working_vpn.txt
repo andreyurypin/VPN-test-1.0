@@ -1,1 +1,1 @@
-vless://80d28ffe-b740-43cf-afb5-ed81bc67ef44@109.66.98.234:443?flow=xtls-rprx-vision&fp=firefox&pbk=KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc&security=reality&sid=880a58547b9d2908&sni=0bc585t.nl14.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | FB202E
+vless://1235431b-b6b8-4add-bff4-a6d71bcc4d71@119.12.172.195:443?flow=xtls-rprx-vision&fp=firefox&pbk=qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg&security=reality&sid=c11a9913&sni=dl.google.com&type=tcp#HK 🇭🇰 | @Raydikalx | A9BF0B
